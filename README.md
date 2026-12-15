@@ -2,7 +2,11 @@
 
 一个可以离线使用的音乐可视化播放器。低音推动液态金属环起伏，鼓点触发回弹，高频点亮背景里的光丝。切换曲目时，光带的颜色也会随之变化。
 
-![PULSE 音乐播放器与流光背景](./PULSE-preview.jpg)
+[![PULSE 运行预览，点击下载有声演示](./PULSE-demo.webp)](https://github.com/yxp008/pulse-music/raw/refs/heads/main/PULSE-demo.mp4)
+
+**[下载有声演示 · 20 秒 · 720p · MP4](https://github.com/yxp008/pulse-music/raw/refs/heads/main/PULSE-demo.mp4)**
+
+从《Afterglow》的蓝紫光带到《Solar Flare》的赤红光浪，演示中途会打开播放列表并切歌。按下 `F`，就能像视频里一样隐藏控件，全屏欣赏金属环随节奏变形。
 
 ## 开始听歌
 
